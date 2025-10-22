@@ -14,7 +14,7 @@ int main()
     std::ifstream fin("in.txt");
     if (fin.is_open())
     {
-        while (!(fin >> words).eof())
+        while (fin >> words)
         {
             std::cout << words << std::endl;
         }
